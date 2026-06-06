@@ -1,0 +1,9 @@
+{
+  "Main": {
+    "role": "Full-Stack Developer",
+    "subRole": "Web applications built with Next.js, & React, as well as mobile applications built with React Native",
+    "experience": "I have <years>5 years</years> of experience in software development. My journey began back in high school, when I first became interested in <hobby>building websites.</hobby> Today, <stack>I use a modern stack of technologies</stack> and a wide range of libraries.",
+    "links": "links",
+    "socialsText": "to my social media accounts"
+  }
+}

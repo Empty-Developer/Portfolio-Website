@@ -53,3 +53,12 @@
     background-size: 16px 16px;
   }
 }
+
+video::-webkit-media-controls {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.group:hover video::-webkit-media-controls {
+  opacity: 1;
+}
